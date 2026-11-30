@@ -4,4 +4,4 @@ select
     city,
     state_province,
     country_region
-from "northwind_dw"."main"."suppliers"
+from "northwind_dw"."raw"."suppliers"

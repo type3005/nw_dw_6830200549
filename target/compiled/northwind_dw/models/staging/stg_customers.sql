@@ -18,4 +18,4 @@ select distinct
     notes    ,                                    
     attachments  
 
-from "northwind_dw"."main"."customers"
+from "northwind_dw"."raw"."customers"

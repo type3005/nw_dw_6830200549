@@ -3,6 +3,6 @@ northwind_dw:
   outputs:
     dev:
       type: duckdb
-      path: northwind_dw
+      path: northwind_dw.duckdb  # <--- แก้ให้ตรงกับชื่อไฟล์ที่ query.py ใช้
       schema: main
       threads: 1

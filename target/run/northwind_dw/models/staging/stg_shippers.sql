@@ -20,5 +20,5 @@
     web_page                                     
     notes                                        
     attachments
-from "northwind_dw"."main"."shippers"
+from "northwind_dw"."raw"."shippers"
   );

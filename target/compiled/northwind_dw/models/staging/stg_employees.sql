@@ -17,4 +17,4 @@ select distinct
     web_page    ,                           
     notes    ,                      
     attachments            
-from "northwind_dw"."main"."employees"
+from "northwind_dw"."raw"."employees"
