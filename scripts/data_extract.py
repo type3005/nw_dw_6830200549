@@ -63,3 +63,36 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+###
+
+import pandas as pd
+from pathlib import Path
+
+folder = Path("raw_data/raw")
+
+for file in folder.glob("*.csv"):
+    df = pd.read_csv(file)
+    print(file.name, ":", len(df), "แถว")
+####
+import pandas as pd
+
+orders = pd.read_csv("raw_data/raw/orders.csv")
+legacy = pd.read_csv("raw_data/legacy/orders.csv")
+
+print("orders:")
+print(orders["order_date"].dtype)
+
+print("legacy_orders:")
+print(legacy["order_date"].dtype)
+###
+import pandas as pd
+
+orders = pd.read_csv("raw_data/raw/orders.csv")
+legacy = pd.read_csv("raw_data/legacy/orders.csv")
+
+print("orders:", orders["order_date"].dtype)
+print("legacy_orders:", legacy["order_date"].dtype)
+###
+products = pd.read_csv("raw_data/raw/products.csv")
+
+print(products["supplier_ids"].value_counts(dropna=False))

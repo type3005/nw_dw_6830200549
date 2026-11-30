@@ -1,0 +1,8 @@
+nw_dw_6830200549:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: northwind_dw.duckdb
+      schema: main
+      threads: 1
