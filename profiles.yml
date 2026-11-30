@@ -1,8 +1,8 @@
-nw_dw_6830200549:
+northwind_dw:
   target: dev
   outputs:
     dev:
       type: duckdb
-      path: northwind_dw.duckdb
+      path: northwind_dw
       schema: main
       threads: 1

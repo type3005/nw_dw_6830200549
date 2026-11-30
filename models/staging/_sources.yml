@@ -1,0 +1,16 @@
+version: 2
+
+sources:
+  - name: raw
+    description: ข้อมูล northwind ที่โหลดจาก csv
+    schema: raw
+    tables:
+      - name: suppliers
+        description: ผู้จำหน่ายสินค้า
+      - name: customers
+        description: ลูกค้า
+      - name: employees
+        description: พนักงาน
+      - name: shippers
+        description: ผู้ส่งสินค้า
+           

@@ -10,6 +10,7 @@ test-paths: ["tests"]
 seed-paths: ["seeds"]
 macro-paths: ["macros"]
 snapshot-paths: ["snapshots"]
+analysis-paths: ["analyses"]
 
 clean-targets:
   - "target"
@@ -23,3 +24,5 @@ models:
     warehouse:
       +schema: warehouse
       +materialized: table
+  
+  
