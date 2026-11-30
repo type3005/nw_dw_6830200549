@@ -13,4 +13,10 @@ sources:
         description: พนักงาน
       - name: shippers
         description: ผู้ส่งสินค้า
+      
+      - name: orders
+        description: รายการสินค้า
+      
+      - name: products
+        description: สินค้า
            
