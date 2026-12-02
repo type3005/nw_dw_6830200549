@@ -19,4 +19,17 @@ env/
 
 # System files
 .DS_Store
-Thumbs.db
+Thumbs.
+# dbt generated files
+target/
+dbt_packages/
+logs/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# DuckDB databases
+*.duckdb
+*.duckdb.wal

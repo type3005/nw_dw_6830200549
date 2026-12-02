@@ -1,0 +1,41 @@
+
+version: 2
+
+models:
+  # Dimension: Customer
+  - name: dim_customer
+    columns:
+      - name: customer_key
+        data_tests: [ unique, not_null ]
+        
+
+      - name: customer_id
+        data_tests: [ unique, not_null ]
+
+  # Dimension: Employee
+  - name: dim_employee
+    columns:
+      - name: employee_key
+        data_tests: [ unique, not_null ]
+
+      - name: employee_id
+        data_tests: [ unique, not_null ]
+  # Dimension: Product
+  - name: dim_product
+    columns:
+      - name: product_key
+        data_tests: [ unique, not_null ]
+
+      - name: product_id
+        data_tests: [ unique, not_null ]
+
+  # Dimension: Shipper
+  - name: dim_shipper
+    columns:
+      - name: shipper_key
+        data_tests: [ unique, not_null ]
+  # Dimension: Date
+  - name: dim_date
+    columns:
+      - name: date_key
+        data_tests: [ unique, not_null ]

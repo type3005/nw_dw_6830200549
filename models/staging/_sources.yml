@@ -1,3 +1,4 @@
+
 version: 2
 
 sources:
@@ -9,29 +10,21 @@ sources:
         description: ผู้จำหน่ายสินค้า
       - name: customers
         description: ลูกค้า
-        identifier: customer
-
       - name: employees
         description: พนักงาน
       - name: shippers
-        description: ผู้ส่งสินค้า
-      
+        description: ผู้ส่งสินค้า
       - name: orders
-        description: รายการสินค้า
-      
+        description: รายการสั่งซื้อ
       - name: products
         description: สินค้า
       - name: order_details
-        description: รายละเอียดคำสั่งซื้อ
-
+        description: รายละเอียดรายการสั่งซื้อจากระบบปัจจุบัน
+      # Legacy system
       - name: legacy_orders
-        description: รายการคำสั่งซื้อจากระบบเดิม
-
+        description: ใบสั่งซื้อจากระบบเดิม
       - name: legacy_order_details
-        description: รายละเอียดคำสั่งซื้อจากระบบเดิม
-  
-
-version: 2
+        description: รายละเอียดรายการสั่งซื้อจากระบบเดิม
 
 models:
   - name: stg_customers
