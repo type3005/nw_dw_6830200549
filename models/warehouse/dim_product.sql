@@ -4,7 +4,7 @@ with products as (
 
 suppliers as (
     select * from {{ ref('stg_suppliers')}}
-),
+)
 select
     row_number() over (order by p.product_id) as product_key,
     p.product_id,
@@ -21,7 +21,9 @@ select
     p.target_level,
     p.minimum_reorder_quantity,
     p.discontinued,
-    current_timestamp() as load_dttm
+
+    now() as insertion_timestamp
+
 
 from products p
 left join suppliers s on s.supplier_id = p.supplier_id

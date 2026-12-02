@@ -1,33 +1,33 @@
 {
     "path_count": 152,
-    "parsed_path_count": 6,
-    "static_analysis_path_count": 5,
-    "static_analysis_parsed_path_count": 5,
+    "parsed_path_count": 8,
+    "static_analysis_path_count": 6,
+    "static_analysis_parsed_path_count": 6,
     "is_partial_parse_enabled": true,
     "is_static_analysis_enabled": true,
-    "read_files_elapsed": 0.016062516000602045,
-    "load_macros_elapsed": 0.0005532390005100751,
-    "parse_project_elapsed": 0.809035195999968,
-    "patch_sources_elapsed": 2.881299951695837e-05,
-    "process_manifest_elapsed": 0.006815972999902442,
-    "load_all_elapsed": 1.239870653998878,
+    "read_files_elapsed": 0.44282396600010543,
+    "load_macros_elapsed": 0.0005679099999724713,
+    "parse_project_elapsed": 0.7907823199998347,
+    "patch_sources_elapsed": 2.9935999918961897e-05,
+    "process_manifest_elapsed": 0.0026978529999723833,
+    "load_all_elapsed": 1.581136136999703,
     "projects": [
         {
             "project_name": "northwind_dw",
-            "elapsed": 0.8088538880001579,
+            "elapsed": 0.7897793189995355,
             "parsers": [
                 {
                     "parser": "model",
-                    "elapsed": 0.3470474169989757,
-                    "parsed_path_count": 5
+                    "elapsed": 0.37489166299974386,
+                    "parsed_path_count": 6
                 },
                 {
                     "parser": "test",
-                    "elapsed": 0.4617830369988951,
-                    "parsed_path_count": 1
+                    "elapsed": 0.4148626589999367,
+                    "parsed_path_count": 2
                 }
             ],
-            "parsed_path_count": 6
+            "parsed_path_count": 8
         },
         {
             "project_name": "dbt_duckdb",
