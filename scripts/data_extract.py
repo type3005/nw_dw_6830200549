@@ -96,3 +96,19 @@ print("legacy_orders:", legacy["order_date"].dtype)
 products = pd.read_csv("raw_data/raw/products.csv")
 
 print(products["supplier_ids"].value_counts(dropna=False))
+
+
+
+import duckdb
+
+con = duckdb.connect("northwind_dw.duckdb", read_only=True)
+
+print(con.execute("""
+SELECT 'stg_products' AS table_name, COUNT(*) AS total_rows
+FROM main_staging.stg_products
+
+UNION ALL
+
+SELECT 'stg_orders', COUNT(*)
+FROM main_staging.stg_orders
+""").fetchdf())

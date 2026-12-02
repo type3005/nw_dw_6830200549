@@ -1,5 +1,5 @@
 select distinct
-    id as customer_id,
+    id as customer_id ,
     company ,
     last_name ,                
     first_name ,      
@@ -10,12 +10,12 @@ select distinct
     mobile_phone ,                        
     fax_number,                             
     address ,        
-    city     ,              
+    city  ,              
     state_province ,
     zip_postal_code ,                               
     country_region  ,                             
-    web_page    ,                                 
+    web_page   ,                                 
     notes    ,                                    
     attachments  
 
-from "northwind_dw"."raw"."customers"
+from "northwind_dw"."raw"."customer"

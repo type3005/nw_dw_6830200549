@@ -1,0 +1,48 @@
+
+import dbt
+import duckdb
+
+con = duckdb.connect("northwind_dw.duckdb", read_only=True)
+
+tables = [
+    "stg_customers",
+    "stg_employees",
+    "stg_orders",
+    "stg_products",
+    "stg_shippers",
+    "stg_suppliers"
+]
+
+for table in tables:
+    print(f"\n{'=' * 60}")
+    print(f"TABLE: {table}")
+    print('=' * 60)
+
+    df = con.execute(
+        f"SELECT * FROM main_staging.{table} LIMIT 5"
+    ).fetchdf()
+
+    print(df.to_string(index=False))
+
+con.close()
+
+#รันโค้ดตรวจสอบ 9ตาราง {
+dbt show --inline "
+SELECT 'stg_customers' AS model, COUNT(*) AS row_count FROM main_staging.stg_customers
+UNION ALL
+SELECT 'stg_employees', COUNT(*) FROM main_staging.stg_employees
+UNION ALL
+SELECT 'stg_suppliers', COUNT(*) FROM main_staging.stg_suppliers
+UNION ALL
+SELECT 'stg_shippers', COUNT(*) FROM main_staging.stg_shippers
+UNION ALL
+SELECT 'stg_products', COUNT(*) FROM main_staging.stg_products
+UNION ALL
+SELECT 'stg_orders', COUNT(*) FROM main_staging.stg_orders
+UNION ALL
+SELECT 'stg_order_details', COUNT(*) FROM main_staging.stg_order_details
+UNION ALL
+SELECT 'stg_legacy_orders', COUNT(*) FROM main_staging.stg_legacy_orders
+UNION ALL
+SELECT 'stg_legacy_order_details', COUNT(*) FROM main_staging.stg_legacy_order_details
+" --limit 20

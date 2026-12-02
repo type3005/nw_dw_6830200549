@@ -1,0 +1,18 @@
+
+SELECT 'stg_customers' AS model, COUNT(*) AS row_count FROM main_staging.stg_customers
+UNION ALL
+SELECT 'stg_employees', COUNT(*) FROM main_staging.stg_employees
+UNION ALL
+SELECT 'stg_suppliers', COUNT(*) FROM main_staging.stg_suppliers
+UNION ALL
+SELECT 'stg_shippers', COUNT(*) FROM main_staging.stg_shippers
+UNION ALL
+SELECT 'stg_products', COUNT(*) FROM main_staging.stg_products
+UNION ALL
+SELECT 'stg_orders', COUNT(*) FROM main_staging.stg_orders
+UNION ALL
+SELECT 'stg_order_details', COUNT(*) FROM main_staging.stg_order_details
+UNION ALL
+SELECT 'stg_legacy_orders', COUNT(*) FROM main_staging.stg_legacy_orders
+UNION ALL
+SELECT 'stg_legacy_order_details', COUNT(*) FROM main_staging.stg_legacy_order_details
