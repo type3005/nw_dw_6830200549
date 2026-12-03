@@ -57,3 +57,5 @@ con = duckdb.connect("northwind_dw.duckdb", read_only=True)
 
 # ดูชื่อคอลัมน์ทั้งหมด
 print(df.columns.tolist())
+
+

@@ -10,7 +10,8 @@ SELECT
 
     customer_id,
     company ,
-    last_name ,                
+    last_name ,
+    
     first_name ,      
     email_address ,                        
     job_title    ,    

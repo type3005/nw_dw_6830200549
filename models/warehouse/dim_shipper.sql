@@ -1,3 +1,4 @@
+
 WITH shippers AS (
     SELECT *
     FROM {{ ref('stg_shippers') }}
@@ -11,22 +12,22 @@ real_shippers AS (
 
         shipper_id,
         shipper_company,
-        last_name ,                                
-        first_name ,                                  
-        email_address ,                                
-        job_title  ,                                  
-        business_phone ,                              
-        home_phone ,                                   
-        mobile_phone ,                          
-        fax_number ,                                 
-        address ,                                    
-        city  ,                                     
-        state_province ,                             
-        zip_postal_code ,                             
-        country_region   ,                            
-        web_page   ,                                  
-        notes   ,                                     
-        attachments ,
+        last_name,
+        first_name,
+        email_address,
+        job_title,
+        business_phone,
+        home_phone,
+        mobile_phone,
+        fax_number,
+        address,
+        city,
+        state_province,
+        zip_postal_code,
+        country_region,
+        web_page,
+        notes,
+        attachments,
         CURRENT_TIMESTAMP AS load_dttm
 
     FROM shippers
@@ -53,7 +54,6 @@ unknown_shipper AS (
         CAST(NULL AS VARCHAR) AS web_page,
         CAST(NULL AS VARCHAR) AS notes,
         CAST(NULL AS VARCHAR) AS attachments,
-        
         CURRENT_TIMESTAMP AS load_dttm
 )
 

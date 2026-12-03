@@ -1,7 +1,7 @@
 select distinct
-    ompany as shipper_company  ,                                  
-    laid  as shipper_id  ,                                       
-    cst_name ,                                
+    company as shipper_company  ,                                  
+    id  as shipper_id  ,                                       
+    last_name ,                                
     first_name ,                                  
     email_address ,                                
     job_title  ,                                  
